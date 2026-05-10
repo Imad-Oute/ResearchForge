@@ -1,0 +1,23 @@
+code: rf-pipeline
+type: orchestrator
+layer: intelligence
+module: workflow
+version: 1.0.0
+
+modes:
+  - full
+  - pfe
+  - resume
+
+preceded_by: []
+followed_by: []
+
+outputs:
+  - path: "_rf/pipeline-state.md"
+    type: md
+    artifact: pipeline-state
+    required: true
+  - path: "_rf-output/pipeline/{date}_{run}_process-record.md"
+    type: md
+    artifact: process-record
+    required: true

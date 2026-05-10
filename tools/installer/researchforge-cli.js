@@ -69,8 +69,8 @@ function findProjectRoot(startDir = process.cwd()) {
 
 const AI_TOOL_CONFIGS = {
   claude: { dir: '.claude/commands', ext: '.md' },
-  cursor: { dir: '.cursor/rules', ext: '.mdc' },
-  windsurf: { dir: '.windsurf/rules', ext: '.md' },
+  gemini: { dir: '.gemini/commands', ext: '.md' },
+  copilot: { dir: '.github/instructions', ext: '.instructions.md' },
 };
 
 function installSkillsToIde(skillDirs, projectRoot, aiTools) {
@@ -199,8 +199,13 @@ ${chalk.bold('Modules:')}
   ${chalk.yellow('citation-manager')}     Generate, format, and validate citations (APA, IEEE, Chicago…)
   ${chalk.yellow('thesis-builder')}       Build PFE/thesis structure, expand sections, review drafts
 
-${chalk.bold('After install, skills appear as slash commands in your AI IDE:')}
-  ${chalk.gray('/rf-doc-ingest, /rf-lit-scout, /rf-cite-generate, /rf-thesis-structure …')}
+${chalk.bold('Supported AI CLIs / IDEs:')}
+  ${chalk.yellow('Claude Code')}     → ${chalk.gray('.claude/commands/')}
+  ${chalk.yellow('Gemini CLI')}      → ${chalk.gray('.gemini/commands/')}
+  ${chalk.yellow('GitHub Copilot')}  → ${chalk.gray('.github/instructions/')}
+
+${chalk.bold('After install, skills appear as slash commands:')}
+  ${chalk.gray('/rf-pipeline, /rf-doc-ingest, /rf-lit-scout, /rf-cite-generate, /rf-thesis-structure …')}
 `);
 }
 
@@ -271,8 +276,8 @@ async function runInstall() {
     message: 'AI IDE(s) to install skills into:',
     choices: [
       { title: 'Claude Code', value: 'claude', selected: true },
-      { title: 'Cursor', value: 'cursor', selected: false },
-      { title: 'Windsurf', value: 'windsurf', selected: false },
+      { title: 'Gemini CLI', value: 'gemini', selected: false },
+      { title: 'GitHub Copilot', value: 'copilot', selected: false },
     ],
     min: 1,
   });

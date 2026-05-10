@@ -1,0 +1,1 @@
+Activate the academic reviewer (`src/modules/thesis-builder/rf-thesis-review/SKILL.md`). Gate skill. Detect mode: "argument"/"reasoning" → argument; "tone"/"language" → tone; "supervisor"/"Socratic" → supervisor; default → full.

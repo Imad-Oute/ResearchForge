@@ -1,0 +1,1 @@
+Activate the section writer (`src/modules/thesis-builder/rf-thesis-section/SKILL.md`). Detect mode: "expand"/"develop" → expand; "translate"/"traduis" → translate; default → write. If a section name is specified in the invocation, target that section directly.

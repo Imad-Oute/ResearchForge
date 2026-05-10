@@ -1,0 +1,1 @@
+Activate the literature scout (`src/modules/literature-review/rf-lit-scout/SKILL.md`). Detect mode from context: seed paper provided → seed; "seminal"/"foundational" → seminal; "I have a list" → manual; default → keyword.

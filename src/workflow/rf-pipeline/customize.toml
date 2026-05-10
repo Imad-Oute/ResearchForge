@@ -1,0 +1,8 @@
+[workflow]
+activation_steps_prepend = []
+activation_steps_append  = []
+persistent_facts = [
+  "file:{project-root}/_rf/research-context.md",
+  "file:{project-root}/_rf/pipeline-state.md",
+]
+on_complete = ""

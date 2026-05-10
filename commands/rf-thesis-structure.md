@@ -1,0 +1,1 @@
+Activate the structure architect (`src/modules/thesis-builder/rf-thesis-structure/SKILL.md`). Detect mode from research-context.md type: pfe → pfe; master/phd → master; paper/article → paper; unknown → custom.

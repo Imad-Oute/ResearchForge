@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${RF_PLUGIN_ROOT}/hooks/announce-rf-loaded.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}
