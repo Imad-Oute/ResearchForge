@@ -1,0 +1,17 @@
+code: rf-lit-gap
+type: workflow
+layer: intelligence
+module: literature-review
+version: 1.0.0
+
+modes:
+  - create
+
+preceded_by: [rf-lit-synthesize]
+followed_by: [rf-thesis-section]
+
+outputs:
+  - path: "_rf-output/literature/{date}_{run}_gap-analysis.md"
+    type: md
+    artifact: gap-analysis
+    required: true

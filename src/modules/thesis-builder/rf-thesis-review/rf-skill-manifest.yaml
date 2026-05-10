@@ -1,0 +1,17 @@
+code: rf-thesis-review
+type: workflow
+layer: intelligence
+module: thesis-builder
+version: 1.0.0
+
+modes:
+  - create
+
+preceded_by: [rf-thesis-section]
+followed_by: []
+
+outputs:
+  - path: "_rf-output/thesis/{date}_{run}_{section-name}_review.md"
+    type: md
+    artifact: section-review
+    required: true

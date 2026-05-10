@@ -1,0 +1,11 @@
+code: rf-status
+type: reference
+layer: intelligence
+module: core
+version: 1.0.0
+
+modes:
+  - create
+
+preceded_by: [rf-init]
+followed_by: []

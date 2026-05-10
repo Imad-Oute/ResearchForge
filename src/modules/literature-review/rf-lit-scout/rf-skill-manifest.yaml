@@ -1,0 +1,18 @@
+code: rf-lit-scout
+type: workflow
+layer: intelligence
+module: literature-review
+version: 1.0.0
+
+modes:
+  - create
+  - resume
+
+preceded_by: [rf-init]
+followed_by: [rf-lit-synthesize]
+
+outputs:
+  - path: "_rf-output/literature/{date}_{run}_paper-list.md"
+    type: md
+    artifact: paper-list
+    required: true

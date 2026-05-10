@@ -1,0 +1,17 @@
+code: rf-cite-format
+type: workflow
+layer: intelligence
+module: citation-manager
+version: 1.0.0
+
+modes:
+  - create
+
+preceded_by: [rf-cite-generate]
+followed_by: []
+
+outputs:
+  - path: "_rf-output/citations/{date}_{run}_references-formatted.md"
+    type: md
+    artifact: formatted-references
+    required: true

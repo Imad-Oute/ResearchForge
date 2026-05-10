@@ -1,0 +1,18 @@
+code: rf-thesis-section
+type: workflow
+layer: intelligence
+module: thesis-builder
+version: 1.0.0
+
+modes:
+  - create
+  - resume
+
+preceded_by: [rf-thesis-structure]
+followed_by: [rf-thesis-review]
+
+outputs:
+  - path: "_rf-output/thesis/{date}_{run}_{section-name}_draft.md"
+    type: md
+    artifact: section-draft
+    required: true

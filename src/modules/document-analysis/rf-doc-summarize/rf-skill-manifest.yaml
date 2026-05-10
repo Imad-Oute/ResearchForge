@@ -1,0 +1,18 @@
+code: rf-doc-summarize
+type: workflow
+layer: intelligence
+module: document-analysis
+version: 1.0.0
+
+modes:
+  - create
+  - resume
+
+preceded_by: [rf-doc-ingest]
+followed_by: [rf-lit-synthesize, rf-thesis-section]
+
+outputs:
+  - path: "_rf-output/doc-analysis/{date}_{run}_{doc-name}_summary.md"
+    type: md
+    artifact: document-summary
+    required: true

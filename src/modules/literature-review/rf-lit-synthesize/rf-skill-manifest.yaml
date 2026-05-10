@@ -1,0 +1,18 @@
+code: rf-lit-synthesize
+type: workflow
+layer: intelligence
+module: literature-review
+version: 1.0.0
+
+modes:
+  - create
+  - resume
+
+preceded_by: [rf-lit-scout]
+followed_by: [rf-lit-gap, rf-thesis-section]
+
+outputs:
+  - path: "_rf-output/literature/{date}_{run}_synthesis.md"
+    type: md
+    artifact: literature-synthesis
+    required: true

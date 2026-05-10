@@ -1,0 +1,17 @@
+code: rf-cite-check
+type: workflow
+layer: intelligence
+module: citation-manager
+version: 1.0.0
+
+modes:
+  - create
+
+preceded_by: [rf-cite-generate]
+followed_by: []
+
+outputs:
+  - path: "_rf-output/citations/{date}_{run}_citation-check-report.md"
+    type: md
+    artifact: citation-check-report
+    required: true

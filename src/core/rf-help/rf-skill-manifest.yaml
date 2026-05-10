@@ -1,0 +1,11 @@
+code: rf-help
+type: reference
+layer: intelligence
+module: core
+version: 1.0.0
+
+modes:
+  - create
+
+preceded_by: []
+followed_by: []

@@ -1,0 +1,57 @@
+{
+  "name": "researchforge",
+  "version": "1.0.0",
+  "description": "ResearchForge: AI-native research assistant CLI. Modules for document analysis, literature review, citation management, and thesis/PFE building — purpose-built for academic researchers and graduate students.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Imad-Oute/ResearchForge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Imad-Oute/ResearchForge/issues"
+  },
+  "homepage": "https://github.com/Imad-Oute/ResearchForge#readme",
+  "keywords": [
+    "ai",
+    "cli",
+    "research",
+    "academic",
+    "thesis",
+    "pfe",
+    "literature-review",
+    "citations",
+    "claude",
+    "scientific-writing"
+  ],
+  "main": "tools/installer/researchforge-cli.js",
+  "bin": {
+    "researchforge": "tools/installer/researchforge-cli.js",
+    "rf": "tools/installer/researchforge-cli.js"
+  },
+  "files": [
+    "tools/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "validate": "node tools/validate-skills.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write \"**/*.{js,mjs,json,md,yaml,yml}\"",
+    "format:check": "prettier --check \"**/*.{js,mjs,json,md,yaml,yml}\""
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "fs-extra": "^11.2.0",
+    "prompts": "^2.4.2",
+    "yaml": "^2.4.1"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "prettier": "^3.2.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

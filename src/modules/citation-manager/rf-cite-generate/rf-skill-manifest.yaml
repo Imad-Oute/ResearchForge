@@ -1,0 +1,18 @@
+code: rf-cite-generate
+type: workflow
+layer: intelligence
+module: citation-manager
+version: 1.0.0
+
+modes:
+  - create
+  - resume
+
+preceded_by: []
+followed_by: [rf-cite-format, rf-cite-check]
+
+outputs:
+  - path: "_rf-output/citations/{date}_{run}_references.md"
+    type: md
+    artifact: reference-list
+    required: true

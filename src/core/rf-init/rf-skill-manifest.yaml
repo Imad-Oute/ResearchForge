@@ -1,0 +1,18 @@
+code: rf-init
+type: workflow
+layer: intelligence
+module: core
+version: 1.0.0
+
+modes:
+  - create
+  - resume
+
+preceded_by: []
+followed_by: []
+
+outputs:
+  - path: "_rf-output/init/{date}_{run}_research-context.md"
+    type: md
+    artifact: research-context
+    required: true

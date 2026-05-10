@@ -1,0 +1,17 @@
+code: rf-doc-extract
+type: workflow
+layer: intelligence
+module: document-analysis
+version: 1.0.0
+
+modes:
+  - create
+
+preceded_by: [rf-doc-ingest]
+followed_by: [rf-lit-synthesize, rf-cite-generate]
+
+outputs:
+  - path: "_rf-output/doc-analysis/{date}_{run}_{doc-name}_extract.md"
+    type: md
+    artifact: extraction
+    required: true
